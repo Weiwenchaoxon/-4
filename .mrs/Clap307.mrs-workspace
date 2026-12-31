@@ -1,0 +1,12 @@
+{
+  "folders": [
+    { "path": "." },
+    { "name": "Clap307", "path": ".." }
+  ],
+  "settings": {
+    "mrs.workspace.type": "project",
+    "files.encoding": "utf8",
+    "files.associations": { "*.c": "c", "*.h": "c" }
+  }
+}
+
